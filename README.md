@@ -212,6 +212,6 @@ The Decision Tree achieved 99.63% accuracy on the selected test set.
 **Note:** These results are based on one train-test split and do not guarantee the same performance on unseen real-world data.
 
 ## Author
+Anisa Zaib
 
-Machine Learning Project – Banknote Authentication
 
